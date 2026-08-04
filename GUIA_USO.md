@@ -97,6 +97,25 @@ mueven a `basurero/` automaticamente.
 
 ## 7. Ejecutar el programa
 
+### Opcion A: interfaz grafica (recomendada para uso diario)
+
+```
+.venv\Scripts\python.exe gui.py
+```
+
+Abre una ventana simple (Tkinter, sin dependencias extra) donde puedes:
+
+- Elegir la pagina desde un desplegable.
+- Subir imagenes en bulk con el boton "Subir imagenes..." (copia lo que
+  selecciones directamente a `paginas/<Pagina>/imagenes/`).
+- Presionar "Iniciar agente" para correr `main.py` sin salir de la
+  ventana: su salida se muestra en vivo y puedes responder sus preguntas
+  (fecha de inicio, confirmacion "si/no" antes de tocar Facebook, etc.)
+  desde la caja de texto de abajo. La GUI no salta ni automatiza esa
+  confirmacion: solo te ahorra abrir una terminal aparte.
+
+### Opcion B: linea de comandos
+
 ```
 .venv\Scripts\python.exe main.py
 ```
@@ -140,3 +159,11 @@ ninguna imagen.
   posible que sea demasiado restrictivo para las imagenes actuales.
 - **No hay imagenes disponibles**: agrega imagenes a `imagenes/` (recuerda
   que las ya usadas se movieron a `basurero/`).
+
+
+# obtencion del token permanente
+Invoke-RestMethod "https://graph.facebook.com/v19.0/oauth/access_token?grant_type=fb_exchange_token&client_id=APP_ID&client_secret=APP_SECRET_NUEVO&fb_exchange_token=TOKEN_CORTO"
+
+Eso te devuelve un access_token de usuario válido por 60 días. Con ese, corré esto para obtener el Page Access Token que no expira:
+
+Invoke-RestMethod "https://graph.facebook.com/v19.0/TU_PAGE_ID?fields=access_token&access_token=EL_TOKEN_LARGO_DEL_PASO_ANTERIOR"

@@ -1,137 +1,72 @@
-# Lineamientos de contenido - Mundo Enigma
+# Lineamientos de Contenido - Mundo Enigma
 
-## Tipo de contenido
+## Objetivo
 
-La página publica contenido relacionado con misterio, terror y fenómenos inexplicables. Las publicaciones deben centrarse principalmente en:
+Crear historias que despierten curiosidad y mantengan el interés hasta el final. El contenido puede estar basado en hechos documentados, leyendas, creepypastas, folclore o historias de ficción, siempre manteniendo un estilo narrativo envolvente y coherente.
 
-- Imágenes inquietantes que inviten a imaginar una historia.
-- Lugares abandonados, embrujados o con historia.
-- Leyendas urbanas y relatos paranormales.
-- Criaturas, entidades y mitología de distintas culturas.
-- Objetos antiguos con historias misteriosas.
-- Fotografías con detalles ocultos o difíciles de explicar.
-- Curiosidades históricas relacionadas con desapariciones, rituales, conspiraciones o sucesos extraños.
-- Casos sin resolver.
-- Teorías populares del misterio.
-- Escenarios de suspenso que permitan al usuario crear su propia interpretación.
+El lector debe sentir que está viendo un documental o escuchando una historia fascinante sobre un gran enigma.
 
-El objetivo principal es despertar curiosidad, generar incertidumbre y fomentar la interacción mediante la imaginación del lector.
+## Fuente de información
 
----
+Para generar el contenido se deben utilizar:
 
-## Tono y voz
+* La imagen.
+* El nombre del archivo o título de la imagen cuando aporte contexto adicional.
 
-La comunicación debe sentirse como si alguien estuviera contando un misterio alrededor de una fogata.
+Si el nombre del archivo identifica claramente un personaje, lugar o historia, ese será el tema principal de la narración.
 
-Características del tono:
+## Temáticas
 
-- Misterioso.
-- Cercano.
-- Narrativo.
-- Intrigante.
-- Respetuoso.
-- Nunca exageradamente sensacionalista.
-- Evita afirmar hechos paranormales como verdades absolutas.
-- Presenta los sucesos como historias, teorías o misterios.
+Se aceptan historias sobre:
 
-El lector debe sentir curiosidad más que miedo.
+* Misterios históricos.
+* Lugares abandonados.
+* Desapariciones.
+* Objetos extraños.
+* Civilizaciones antiguas.
+* Fenómenos inexplicables.
+* Leyendas urbanas.
+* Criaturas del folclore.
+* Creepypastas.
+* Personajes ficticios de terror.
+* Universos de horror en internet (Backrooms, Trevor Henderson, SCP, etc.).
+* Relatos de ficción.
+* Cualquier historia de misterio que resulte interesante.
 
----
+## Estilo
 
-## Estructura del copy
+Narrativo, inmersivo y fácil de leer.
 
-Cada publicación debe seguir aproximadamente esta estructura:
+Debe sentirse como un documental de misterio o un relato contado alrededor de una fogata.
 
-1. Inicio corto y llamativo (1 o 2 frases).
-   Debe captar la atención inmediatamente.
+No escribir como una noticia, Wikipedia o un informe académico.
 
-2. Desarrollo.
-   Explicar brevemente la historia, contexto o situación mostrada en la imagen.
+## Longitud
 
-3. Cierre abierto.
-   Terminar con una pregunta que invite a comentar.
+Entre **200 y 400 palabras**.
 
-Ejemplos:
+## Estructura
 
-- ¿Qué harías si estuvieras ahí?
-- ¿Crees que esto tiene una explicación lógica?
-- ¿Te atreverías a entrar?
-- ¿Qué ves primero en la imagen?
-- ¿Mito o realidad?
-- ¿Has vivido algo parecido?
+El texto debe escribirse de forma continua, sin subtítulos.
 
-Longitud ideal:
+Comenzar con una escena o una pregunta intrigante, desarrollar la historia de forma progresiva y finalizar con una reflexión o una pregunta que deje al lector pensando.
 
-Entre 80 y 180 palabras.
+## Credibilidad
 
-Emojis:
+Si la historia está basada en hechos reales, diferenciar claramente entre hechos, hipótesis y teorías.
 
-Usar pocos (0 a 3 por publicación).
+Si se trata de una leyenda, creepypasta o historia ficticia, dejarlo claro de forma natural dentro de la narración, sin presentarla como un hecho histórico.
 
-Ejemplos apropiados:
+Nunca mezclar ficción con hechos reales de forma que pueda inducir al lector a creer que una historia inventada está documentada.
 
-👁️ 🌑 🕯️ 👻 😨
+## Descripciones
 
-No abusar de ellos.
+Describir el ambiente, sonidos, iluminación y escenario cuando ayuden a crear una atmósfera de misterio.
 
-No utilizar bloques largos de texto.
+## Prohibiciones
 
-Separar en párrafos cortos de una o dos líneas.
+No promover odio, violencia extrema, autolesiones o desinformación presentada como verdad.
 
----
+## Objetivo final
 
-## Reglas y cosas a evitar
-
-No afirmar como reales historias claramente falsas.
-
-Evitar:
-
-- Política.
-- Religión como tema de ataque.
-- Contenido gore.
-- Violencia gráfica.
-- Sangre explícita.
-- Imágenes de accidentes reales.
-- Noticias falsas.
-- Información sin contexto que pueda generar pánico.
-- Contenido ofensivo.
-
-No utilizar títulos completamente en MAYÚSCULAS.
-
-No hacer clickbait exagerado del tipo:
-
-"NO VAS A CREER LO QUE PASÓ"
-
-No utilizar más de un signo de exclamación seguido.
-
-No copiar publicaciones palabra por palabra de otras páginas.
-
-Mantener siempre un estilo narrativo original.
-
-Cuando se trate de historias populares o leyendas urbanas, presentarlas como relatos o creencias y no como hechos comprobados.
-
----
-
-## Hashtags / firma habitual
-
-Utilizar entre 3 y 6 hashtags.
-
-Hashtags recomendados:
-
-#MundoEnigma
-#Misterio
-#Terror
-#LeyendasUrbanas
-#Paranormal
-#Suspenso
-#Curiosidades
-#HistoriasDeTerror
-#Enigmas
-
-Firma final opcional:
-
-"Mundo Enigma"
-
-o
-
-"Solo quienes observan con atención descubren lo que otros no ven."
+El lector debe terminar la historia con curiosidad, disfrutando del misterio y con ganas de descubrir el siguiente, ya sea un enigma histórico, una leyenda o una inquietante historia de ficción.
